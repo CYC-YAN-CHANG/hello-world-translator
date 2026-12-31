@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+build/
+dist/
+release/
+artifacts/
+*.log
+.DS_Store
+Thumbs.db
